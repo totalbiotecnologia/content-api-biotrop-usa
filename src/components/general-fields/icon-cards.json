@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_general_fields_icon_cards",
+  "info": {
+    "displayName": "Icon Card",
+    "icon": "apps",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "icon": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "icon_text": {
+      "type": "string"
+    }
+  }
+}

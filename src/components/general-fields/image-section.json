@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_general_fields_image_sections",
+  "info": {
+    "displayName": "Image Section",
+    "icon": "picture"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "image": {
+      "allowedTypes": [
+        "images"
+      ],
+      "type": "media",
+      "multiple": false
+    }
+  }
+}

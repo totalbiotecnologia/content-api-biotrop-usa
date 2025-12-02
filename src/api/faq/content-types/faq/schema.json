@@ -1,0 +1,21 @@
+{
+  "kind": "singleType",
+  "collectionName": "faqs",
+  "info": {
+    "singularName": "faq",
+    "pluralName": "faqs",
+    "displayName": "FAQ Page"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "FAQs": {
+      "displayName": "FAQs",
+      "type": "component",
+      "repeatable": true,
+      "component": "page-fields.fa-qs"
+    }
+  }
+}

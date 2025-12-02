@@ -1,0 +1,52 @@
+{
+  "kind": "collectionType",
+  "collectionName": "contact_form_entries",
+  "info": {
+    "singularName": "contact-form-entry",
+    "pluralName": "contact-form-entries",
+    "displayName": "Contact Form Submission",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "email": {
+      "type": "email",
+      "required": true
+    },
+    "phone": {
+      "type": "string"
+    },
+    "city": {
+      "type": "string"
+    },
+    "state": {
+      "type": "string"
+    },
+    "crop": {
+      "type": "string"
+    },
+    "opt_in": {
+      "type": "boolean",
+      "required": true
+    },
+    "type": {
+      "type": "enumeration",
+      "enum": [
+        "contact",
+        "visit"
+      ],
+      "required": true,
+      "private": true
+    },
+    "subject": {
+      "type": "text"
+    }
+  }
+}

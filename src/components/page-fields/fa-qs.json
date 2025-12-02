@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_page_fields_fa_qs",
+  "info": {
+    "displayName": "FAQs",
+    "icon": "bulletList"
+  },
+  "options": {},
+  "attributes": {
+    "question": {
+      "type": "text"
+    },
+    "answer": {
+      "type": "blocks"
+    }
+  }
+}

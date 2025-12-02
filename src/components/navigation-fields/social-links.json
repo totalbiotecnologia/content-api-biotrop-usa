@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_navigation_fields_social_links",
+  "info": {
+    "displayName": "social_links",
+    "icon": "bulletList"
+  },
+  "options": {},
+  "attributes": {
+    "social_link_url": {
+      "type": "string",
+      "required": true
+    },
+    "social_link_icon": {
+      "allowedTypes": [
+        "images"
+      ],
+      "type": "media",
+      "multiple": false,
+      "required": true
+    }
+  }
+}

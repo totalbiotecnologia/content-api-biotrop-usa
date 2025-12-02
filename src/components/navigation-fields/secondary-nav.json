@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_navigation_fields_secondary_navs",
+  "info": {
+    "displayName": "secondary_nav",
+    "icon": "bulletList"
+  },
+  "options": {},
+  "attributes": {
+    "navigation_title": {
+      "type": "string",
+      "required": true
+    },
+    "navigation_url": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

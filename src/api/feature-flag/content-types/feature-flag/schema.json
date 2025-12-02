@@ -1,0 +1,23 @@
+{
+  "kind": "singleType",
+  "collectionName": "feature_flags",
+  "info": {
+    "singularName": "feature-flag",
+    "pluralName": "feature-flags",
+    "displayName": "Feature Flags"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "products_list": {
+      "type": "boolean",
+      "default": false
+    },
+    "news": {
+      "type": "boolean",
+      "default": false
+    }
+  }
+}

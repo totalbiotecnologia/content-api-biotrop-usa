@@ -1,0 +1,73 @@
+# ============================================
+# 🔒 ENVIRONMENT VARIABLES
+# ============================================
+.env
+.env.*
+.dockerignore
+
+# ============================================
+# 📦 NODE DEPENDENCIES
+# ============================================
+node_modules/
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ============================================
+# 🏗️ BUILD OUTPUT (Strapi Admin)
+# ============================================
+build/
+
+# ============================================
+# 📁 STRAPI INTERNAL FOLDERS
+# ============================================
+.strapi/
+.strapi-updater.json
+data-export.tar.gz
+
+# ============================================
+# 🔥 DATABASE (SQLite SQLITE3 OU JSON)
+# NÃO ENVIAR NUNCA!
+# ============================================
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+database/*.json
+database/*.db-journal
+database/
+
+# ============================================
+# 📁 PUBLIC ASSETS
+# (uploads de usuários, imagens enviadas, etc.)
+# --------------------------------------------
+# 👉 O correto é armazenar em AWS S3 / GCS / Cloudflare
+# 👉 NÃO versionar arquivos usuários
+# ============================================
+public/uploads/
+public/*.png
+public/*.jpg
+public/*.jpeg
+public/*.webp
+public/*.mp4
+public/*.mov
+public/*.zip
+public/*.tar
+public/*.gz
+
+# ============================================
+# ⚙️ CONFIG / TEMP / CACHE
+# ============================================
+.cache/
+.tmp/
+logs/
+*.log
+
+# ============================================
+# 🛠️ IDE / SISTEMA OPERACIONAL
+# ============================================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+

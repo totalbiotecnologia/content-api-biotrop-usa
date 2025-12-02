@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_general_fields_icon_card_sections",
+  "info": {
+    "displayName": "Icon Card Section",
+    "icon": "apps",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "card": {
+      "type": "component",
+      "repeatable": true,
+      "component": "general-fields.icon-cards"
+    },
+    "section_title": {
+      "type": "string"
+    }
+  }
+}

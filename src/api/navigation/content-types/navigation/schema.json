@@ -1,0 +1,38 @@
+{
+  "kind": "singleType",
+  "collectionName": "navigations",
+  "info": {
+    "singularName": "navigation",
+    "pluralName": "navigations",
+    "displayName": "Navigation",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "main_nav_item": {
+      "displayName": "main_nav",
+      "type": "component",
+      "repeatable": true,
+      "component": "navigation-fields.main-nav"
+    },
+    "secondary_nav_item": {
+      "displayName": "secondary_nav",
+      "type": "component",
+      "repeatable": true,
+      "component": "navigation-fields.secondary-nav"
+    },
+    "portal_url": {
+      "type": "text",
+      "required": true
+    },
+    "linkedin_url": {
+      "type": "string"
+    },
+    "youtube_url": {
+      "type": "string"
+    }
+  }
+}

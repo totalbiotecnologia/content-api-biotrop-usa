@@ -1,0 +1,127 @@
+{
+  "kind": "collectionType",
+  "collectionName": "products",
+  "info": {
+    "singularName": "product",
+    "pluralName": "products",
+    "displayName": "Product",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "blocks",
+      "required": false
+    },
+    "hero_image": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "product_logo": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "benefit": {
+      "displayName": "product_benefits",
+      "type": "component",
+      "repeatable": true,
+      "component": "product-fields.product-benefits"
+    },
+    "use": {
+      "displayName": "product_use",
+      "type": "component",
+      "repeatable": true,
+      "component": "product-fields.product-use"
+    },
+    "application_methods": {
+      "displayName": "product_application_methods",
+      "type": "component",
+      "repeatable": true,
+      "component": "product-fields.product-application-methods"
+    },
+    "image_title": {
+      "type": "string"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "product_gallery": {
+      "type": "media",
+      "multiple": true,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "category": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::category.category",
+      "inversedBy": "products"
+    },
+    "crops": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::crop.crop",
+      "inversedBy": "products"
+    },
+    "excerpt": {
+      "type": "text",
+      "required": false,
+      "maxLength": 90
+    },
+    "card_excerpt": {
+      "type": "text"
+    },
+    "has_single_page": {
+      "type": "boolean",
+      "default": true
+    },
+    "product_page_meta": {
+      "type": "component",
+      "repeatable": false,
+      "component": "page-fields.page-meta"
+    },
+    "order": {
+      "type": "integer",
+      "required": true
+    },
+    "content": {
+      "type": "blocks"
+    },
+    "hero_text_color": {
+      "type": "customField",
+      "regex": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$",
+      "customField": "plugin::color-picker.color"
+    },
+    "hero_background_color": {
+      "type": "customField",
+      "regex": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$",
+      "customField": "plugin::color-picker.color"
+    },
+    "slug": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    }
+  }
+}
